@@ -653,7 +653,7 @@ def render_homepage():
 
         <div class="puja-card">
           <a href="anant-kaal-sarp-dosh.html" class="puja-card-img-wrap" aria-label="Anant Kaal Sarp Dosh">
-            <img src="images/kaal-sharp-dosh.jpg" alt="Anant Kaal Sarp Dosh Ujjain" loading="lazy">
+            <img src="images/anant-kaal-sarp.jpg" alt="Anant Kaal Sarp Dosh Ujjain" loading="lazy">
             <span class="puja-card-tag">1st House Rahu</span>
           </a>
           <div class="puja-card-body">
@@ -668,7 +668,7 @@ def render_homepage():
 
         <div class="puja-card">
           <a href="kulik-kaal-sarp-dosh.html" class="puja-card-img-wrap" aria-label="Kulik Kaal Sarp Dosh">
-            <img src="images/kaal-sharp-dosh.jpg" alt="Kulik Kaal Sarp Dosh Ujjain" loading="lazy">
+            <img src="images/kulik-kaal-sarp.jpg" alt="Kulik Kaal Sarp Dosh Ujjain" loading="lazy">
             <span class="puja-card-tag">2nd House Rahu</span>
           </a>
           <div class="puja-card-body">
