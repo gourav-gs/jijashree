@@ -90,7 +90,7 @@ SHIVA_AND_OTHER_PAGES = [
         "mantra": "ॐ नमः शम्भवाय च मयोभवाय च नमः शङ्कराय च मयस्कराय च ॥",
         "mantra_name": "रुद्र नमस्कार मंत्र",
         "mantra_meaning": "Salutations to the Lord who brings peace, joy, and supreme auspiciousness to all creation.",
-        "image": "images/rudrabhishek.jpg",
+        "image": "images/mahakaleshwar-ujjain.jpg",
         "hero_desc": "Laghu Rudra is an advanced Vedic ceremony comprising 121 recitations of Sri Rudram along with an elaborate Havan performed by 11 Vedic scholars.",
         "what_is": "When personal problems become deeply entangled or multiple planetary doshas operate simultaneously, ancient scriptures prescribe Laghu Rudra. It equals the spiritual power of 121 standard Rudrabhisheks performed in a single unified ceremony.",
         "symptoms": [
@@ -122,7 +122,7 @@ SHIVA_AND_OTHER_PAGES = [
         "mantra": "ॐ सर्वो वै रुद्रस्तस्मै रुद्राय नमो अस्तु ॥",
         "mantra_name": "सर्व रुद्र मंत्र",
         "mantra_meaning": "All of existence is Rudra; salutations unto the all-pervading Supreme Divine.",
-        "image": "images/rudrabhishek.jpg",
+        "image": "images/mahakaleshwar-ujjain.jpg",
         "hero_desc": "The pinnacle of Shiva worship. Maha Rudra encompasses 1,331 recitations of Sri Rudram conducted by a team of highly accomplished Vedic scholars over several days.",
         "what_is": "Maha Rudra is one of the highest yagyas mentioned in Vedic scriptures. Equivalent to 11 Laghu Rudras, this momentous ceremony completely cleanses the subtle aura of the devotee and their lineage.",
         "symptoms": [
@@ -193,7 +193,7 @@ SHIVA_AND_OTHER_PAGES = [
         "mantra": "ॐ देवताभ्यः पितृभ्यश्च महायोगिभ्य एव च । नमः स्वाहायै स्वधायै नित्यमेव नमो नमः ॥",
         "mantra_name": "पितृ गायत्री / शांति मंत्र",
         "mantra_meaning": "Salutations always to the Gods, the departed ancestors, and the great yogis. Salutations unto Svaha and Svadha.",
-        "image": "images/NAGBALI.jpg",
+        "image": "images/pitra-dosh.jpg",
         "hero_desc": "Pitra Dosh is formed due to unfulfilled ancestral duties or unsatisfied souls in one's family tree. Performing Pind Daan and Tarpan at Ujjain's Siddhwat removes all generational blockages.",
         "what_is": "When Sun or Moon (representing father and mother) is afflicted by Rahu, Ketu, or Saturn in the 9th or 5th house of the horoscope, Pitra Dosh is created. It leads to lack of progeny, chronic financial scarcity, and bitter domestic disputes. The sacred waters of the Shipra River at Ramghat and the eternal Siddhwat tree in Ujjain grant total ancestral satisfaction.",
         "symptoms": [
@@ -434,7 +434,7 @@ SHIVA_AND_OTHER_PAGES = [
         "mantra": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां वाचं मुखं पदं स्तम्भय जिह्वां कीलय बुद्धिं विनाशय ह्लीं ॐ स्वाहा ॥",
         "mantra_name": "बगलामुखी महामंत्र",
         "mantra_meaning": "O Mother Baglamukhi, paralyze the speech, feet, and intellect of all who harbor evil against me. Grant supreme victory.",
-        "image": "images/rudrabhishek.jpg",
+        "image": "images/baglamukhi-puja.jpg",
         "hero_desc": "Maa Baglamukhi is the 8th Mahavidya, possessing the extraordinary power of Stambhana (paralyzing enemy evil). Her anushthan in Ujjain ensures victory in intractable litigations and corporate wars.",
         "what_is": "When enemies, competitors, or false court cases threaten to destroy your honor, life savings, or freedom, the divine shield of Pitambara Devi (Maa Baglamukhi) is invoked. The ritual uses yellow turmeric, yellow garments, and intense Vedic mantras to neutralize hostility.",
         "symptoms": [

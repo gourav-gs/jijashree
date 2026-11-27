@@ -1,345 +1,574 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Pandit Ji Ujjain - Pandit Rahul Sharma</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kaal-sarp-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/anant-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Anant Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kulik-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Kulik Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/vasuki-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Vasuki Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/shankhpal-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Shankhpal Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/padma-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Padma Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/mahapadma-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Mahapadma Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/takshak-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Takshak Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/karkotak-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Karkotak Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/shankhachur-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Shankhachur Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/ghatak-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Ghatak Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/vishdhar-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Vishdhar Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/sheshnag-kaal-sarp-dosh.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Sheshnag Kaal Sarp Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kaal-sarp-puja-cost-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/payment.jpeg</image:loc>
+      <image:title>Kaal Sarp Dosh Puja Cost in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kaal-sarp-puja-dates-muhurat.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Kaal Sarp Dosh Puja Shubh Muhurat 2026</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kaal-sarp-puja-vidhi-niyam.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Kaal Sarp Puja Vidhi &amp; Strict Niyam</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/mangal-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mangal-dosh.jpg</image:loc>
+      <image:title>Mangal Dosh Nivaran Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/bhat-puja-mangalnath-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/bhat-puja-mangalnath.jpg</image:loc>
+      <image:title>Bhat Puja at Mangalnath Temple, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/ark-vivah-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/ark.png</image:loc>
+      <image:title>Ark Vivah Ritual in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kumbh-vivah-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kumbh-vivah.jpg</image:loc>
+      <image:title>Kumbh Vivah Ritual in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/angarak-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mangal-dosh.jpg</image:loc>
+      <image:title>Angarak Dosh Shanti Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/mangal-dosh-lakshan-upay.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mangal-dosh.jpg</image:loc>
+      <image:title>Mangal Dosh Symptoms &amp; Vedic Upay Guide</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/mahamrityunjay-jaap-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mahamrityunjay.png</image:loc>
+      <image:title>Mahamrityunjay Jaap &amp; Anushthan in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/rudrabhishek-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/rudrabhishek.jpg</image:loc>
+      <image:title>Rudrabhishek Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/laghu-rudra-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mahakaleshwar-ujjain.jpg</image:loc>
+      <image:title>Laghu Rudra Anushthan in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/maha-rudra-anushthan-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mahakaleshwar-ujjain.jpg</image:loc>
+      <image:title>Maha Rudra Anushthan in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/narayan-nagbali-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/NAGBALI.jpg</image:loc>
+      <image:title>Narayan Nagbali Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/pitra-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pitra-dosh.jpg</image:loc>
+      <image:title>Pitra Dosh Nivaran Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/navgrah-shanti-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/navgraha.jpg</image:loc>
+      <image:title>Navgrah Shanti Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/shani-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/shani.png</image:loc>
+      <image:title>Shani Dosh &amp; Sade Sati Shanti in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/rahu-ketu-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/Rahu-and-Ketu.jpg</image:loc>
+      <image:title>Rahu Ketu Shanti Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/guru-chandal-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/guru.png</image:loc>
+      <image:title>Guru Chandal Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/rin-mukti-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/rin.png</image:loc>
+      <image:title>Rin Mukti Puja in Ujjain (Debt Liberation)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/vish-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/vish-dosh.png</image:loc>
+      <image:title>Vish Dosh Nivaran Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/baglamukhi-anushthan-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/baglamukhi-puja.jpg</image:loc>
+      <image:title>Maa Baglamukhi Anushthan in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/chandal-dosh-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/guru.png</image:loc>
+      <image:title>Chandal Dosh Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/pandit-ji-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Pandit Ji Ujjain — Pandit Rahul Sharma</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/ujjain-pandit-ji-contact-number.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Ujjain Pandit Ji Contact Number &amp; Booking</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/best-pandit-for-kaal-sarp-puja-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/kaal-sharp-dosh.jpg</image:loc>
+      <image:title>Best Pandit for Kaal Sarp Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/mangalnath-mandir-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/bhat-puja-mangalnath.jpg</image:loc>
+      <image:title>Shri Mangalnath Mandir, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/mahakaleshwar-temple-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/mahakaleshwar-ujjain.jpg</image:loc>
+      <image:title>Shri Mahakaleshwar Jyotirlinga, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/ramghat-ujjain-puja.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pitra-dosh.jpg</image:loc>
+      <image:title>Ramghat on the Holy Shipra River, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/siddhwat-ujjain-puja.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pitra-dosh.jpg</image:loc>
+      <image:title>Shri Siddhwat Temple, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/kal-bhairav-temple-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Shri Kal Bhairav Mandir, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/harsiddhi-mata-mandir-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/gallery/gallery-3.jpeg</image:loc>
+      <image:title>Maa Harsiddhi Shaktipeeth, Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/online-puja-booking-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Online Live Stream Vedic Puja in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/nri-puja-services-ujjain.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>NRI Vedic Puja Services in Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/puja-prasad-delivery.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/gallery/gallery-4.jpeg</image:loc>
+      <image:title>Puja Prasad &amp; Energized Yantra Delivery</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/about-pandit-ji.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>About Pandit Rahul Sharma (पंडित राहुल शर्मा)</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/gallery.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/gallery/gallery-1.jpeg</image:loc>
+      <image:title>Vedic Puja Photo Gallery — Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/certificates.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/certificates/certificate-1.jpg</image:loc>
+      <image:title>Pandit Rahul Sharma — Certificates &amp; Recognition</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/reviews.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/pandit-hero.jpg</image:loc>
+      <image:title>Devotee Reviews &amp; Testimonials</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/contact.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/payment.jpeg</image:loc>
+      <image:title>Contact Pandit Rahul Sharma — Ujjain</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/privacy-policy.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/logo/Logo.png</image:loc>
+      <image:title>Privacy Policy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/terms.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/logo/Logo.png</image:loc>
+      <image:title>Terms and Conditions</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://pandit-ji-ujjain.onrender.com/refund-policy.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://pandit-ji-ujjain.onrender.com/images/logo/Logo.png</image:loc>
+      <image:title>Refund &amp; Cancellation Policy</image:title>
+    </image:image>
   </url>
 </urlset>

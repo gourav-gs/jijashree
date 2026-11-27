@@ -129,7 +129,7 @@ TEMPLES_AND_INFO_PAGES = [
         "mantra": "ॐ भौमाय नमः । ॐ मंगलाय नमः ॥",
         "mantra_name": "मंगलनाथ स्मरण मंत्र",
         "mantra_meaning": "Salutations to Lord Mangalnath, the celestial focal point of Martian energy, calming all earthly conflicts.",
-        "image": "images/mangal-dosh.jpg",
+        "image": "images/bhat-puja-mangalnath.jpg",
         "hero_desc": "Perched on a serene hillock overlooking the holy Shipra river, Mangalnath Mandir is globally revered as the exact cosmic birthplace of Mars (Mangal Graha) according to the Matsya Purana.",
         "what_is": "In ancient Indian astronomy and Vedic geography, Ujjain was the prime meridian (0° longitude) of the world. Mangalnath Temple stands at the precise astronomical point where the Tropic of Cancer crosses the earth's axis. Devotees from around the world visit this temple to perform Bhat Puja (boiled rice cooling ritual) to resolve marriage obstacles and career blockages.",
         "symptoms": [
@@ -162,7 +162,7 @@ TEMPLES_AND_INFO_PAGES = [
         "mantra": "आकाशे तारकं लिङ्गं पाताले हाटकेश्वरम् । भूलोके च महाकालो लिङ्गत्रय नमोऽस्तु ते ॥",
         "mantra_name": "महाकाल स्मरण श्लोक",
         "mantra_meaning": "Tarakam in the heavens, Hatakeshwar in the netherworld, and Mahakala on earth; I bow to these three supreme lingas.",
-        "image": "images/pandit-hero.jpg",
+        "image": "images/mahakaleshwar-ujjain.jpg",
         "hero_desc": "One of the twelve revered Jyotirlingas in India, Mahakaleshwar is unique as the only south-facing (Dakshinmukhi) Jyotirlinga, possessing unparalleled power to destroy death (Kaal) and all planetary curses.",
         "what_is": "The sacred city of Ujjain revolves around the divine presence of Lord Mahakal. Unlike any other temple on earth, Mahakaleshwar hosts the world-famous Bhasma Aarti at 4:00 AM every morning. Performing Rudrabhishek and Kaal Sarp Shanti under the aura of Mahakal frees devotees from the deepest karmic knots.",
         "symptoms": [
@@ -193,7 +193,7 @@ TEMPLES_AND_INFO_PAGES = [
         "mantra": "शिप्रे नमस्तुभ्यं पवित्रतोये पापहरिणी पालय मां सदैव ॥",
         "mantra_name": "शिप्रा स्तुति मंत्र",
         "mantra_meaning": "O Holy Shipra, embodiment of nectar and destroyer of all sins, protect me and purify my life forever.",
-        "image": "images/gallery/gallery-1.jpeg",
+        "image": "images/pitra-dosh.jpg",
         "hero_desc": "Ramghat is the oldest and most sacred bathing ghat in Ujjain, where Lord Rama performed Pind Daan for his father King Dasharatha. It is the central venue for Simhastha Kumbh Snan and Vedic Visarjan.",
         "what_is": "Flowing through Ujjain, the Shipra River is one of the seven holy rivers of Bharat. Ramghat is the focal ghat where all Kaal Sarp silver serpent immersions, Pitra Dosh Tarpans, and sacred evening Shipra Aartis take place. Bathing here purifies the subtle body before beginning any Vedic ceremony.",
         "symptoms": [
@@ -223,7 +223,7 @@ TEMPLES_AND_INFO_PAGES = [
         "mantra": "ॐ वटवृक्षाय नमः । ॐ पितृदेवाय नमः ॥",
         "mantra_name": "सिद्धवट वंदना मंत्र",
         "mantra_meaning": "Obeisance to the eternal Banyan Tree, bestowing liberation upon departed ancestors and fulfilling all righteous wishes.",
-        "image": "images/gallery/gallery-2.jpeg",
+        "image": "images/pitra-dosh.jpg",
         "hero_desc": "Just as Prayagraj has Akshayavat and Gaya has Vamsavat, Ujjain possesses Siddhwat—the immortal Banyan Tree where Mata Parvati performed intense penance and where Pind Daan brings instant ancestral release.",
         "what_is": "Situated on the banks of the Shipra River, Siddhwat has stood since ancient yugas. It is said that Mughal rulers once chopped it down and covered it with iron plates, yet the divine tree burst through the metal, proving its immortal sanctity. It is the designated site in Ujjain for Narayan Nagbali, Tripindi Shradhha, and Milk Abhishek.",
         "symptoms": [

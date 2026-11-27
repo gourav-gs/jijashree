@@ -57,7 +57,7 @@ MANGAL_DOSH_PAGES = [
         "mantra": "ॐ क्रां क्रीं क्रौं सः भौमाय नमः ॥",
         "mantra_name": "मंगल बीज मंत्र",
         "mantra_meaning": "Sacred seed vibration that calms planetary turbulence and bestows peace, courage, and marital bliss.",
-        "image": "images/mangal-dosh.jpg",
+        "image": "images/bhat-puja-mangalnath.jpg",
         "hero_desc": "Bhat Puja (cooked rice offering) at Mangalnath Temple in Ujjain is the world-renowned ritual to cool the fierce heat of Mars and resolve matrimonial blockages.",
         "what_is": "The term 'Bhat' refers to specially cooked rice. At Mangalnath Temple, which is dedicated to Lord Shiva as the father of Mangal Dev, the Jyotirlinga is enveloped completely in sacred white rice mixed with cooling herbs, curd, and milk. This symbolic covering draws away the fierce, destructive heat of Mars, replacing it with the nurturing qualities of marital harmony and domestic peace.",
         "symptoms": [
@@ -135,7 +135,7 @@ MANGAL_DOSH_PAGES = [
         "mantra": "ॐ विष्णवे नमः । ॐ कलशाय नमः ॥",
         "mantra_name": "विष्णु कलश प्रार्थना मंत्र",
         "mantra_meaning": "Obeisance to Lord Vishnu embodied in the sacred Kumbh, bestowing unbroken marital protection (Akhand Saubhagya).",
-        "image": "images/mangal-dosh.jpg",
+        "image": "images/kumbh-vivah.jpg",
         "hero_desc": "Kumbh Vivah is the sacred Vedic wedding performed by a female devotee with a consecrated earthen pot (Kumbh) containing the presence of Lord Vishnu, eliminating all widowhood doshas.",
         "what_is": "When a girl's horoscope has severe Mangal Dosh (particularly in the 8th house, known as Vaidhavyam Yog), or when she wishes to marry a non-Manglik groom without risk, Vedic Shastras prescribe 'Kumbh Vivah'. The bride is ceremonially wedded to an earthen pot representing Lord Vishnu. The pot absorbs all malefic planetary energy, after which it is immersed in the holy Shipra, granting the bride the status of Akhand Saubhagyavati.",
         "symptoms": [
