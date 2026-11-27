@@ -190,7 +190,7 @@ KAAL_SARP_PAGES.append({
     "mantra": "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि तन्नो रुद्रः प्रचोदयात् ॥",
     "mantra_name": "रुद्र गायत्री मंत्र",
     "mantra_meaning": "May the supreme Mahadeva illuminate our intellect and protect us from all planetary perils.",
-    "image": "images/about.jpeg",
+    "image": "images/pandit-hero.jpg",
     "hero_desc": "Step-by-step authentic scriptural rules for devotees participating in Kaal Sarp Dosh Puja in Ujjain to guarantee maximum positive outcomes.",
     "what_is": "Following traditional Vedic discipline before, during, and after Kaal Sarp Puja ensures that the spiritual vibrations of the mantras are absorbed effectively. Pandit Rahul Sharma provides clear guidance on attire, diet, mental purity, and aftercare.",
     "symptoms": [

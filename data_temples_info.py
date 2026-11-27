@@ -2,6 +2,121 @@
 # Authentic Vedic data for Temples, Online Booking, Trust & Legal Hub (18 pages)
 
 TEMPLES_AND_INFO_PAGES = [
+    # --- PANDIT JI UJJAIN SEO PILLAR PAGES (3 PAGES) ---
+    {
+        "slug": "pandit-ji-ujjain",
+        "title": "Pandit Ji Ujjain | Best Vedic Pandit Rahul Sharma (+91-9752041540)",
+        "description": "Looking for authentic Pandit Ji in Ujjain? Contact Pandit Rahul Sharma (15+ yrs exp) for Kaal Sarp Dosh Puja, Mangal Dosh Bhat Puja at Mangalnath & Rudrabhishek. Call +91-9752041540.",
+        "keywords": "pandit ji ujjain, best pandit ji in ujjain, ujjain pandit ji, pandit ji ujjain contact number, pandit rahul sharma ujjain, pandit ji mangalnath ujjain",
+        "category": "pandit-ujjain",
+        "breadcrumbs": [("Pandit Ji Ujjain", "")],
+        "h1": "Pandit Ji Ujjain — Pandit Rahul Sharma",
+        "hindi_title": "पंडित जी उज्जैन — श्री पंडित राहुल शर्मा (मंगलनाथ एवं महाकालेश्वर तीर्थ पुरोहित)",
+        "mantra": "ॐ गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः । गुरुः साक्षात् परब्रह्म तस्मै श्री गुरवे नमः ॥",
+        "mantra_name": "गुरु वंदना महामंत्र",
+        "mantra_meaning": "Salutations to the revered Vedic Guru and spiritual guide who leads devotees from darkness into divine clarity and peace.",
+        "image": "images/pandit-hero.jpg",
+        "hero_desc": "Searching for a trusted, knowledgeable, and honest Pandit Ji in Ujjain? Pandit Rahul Sharma is a certified Shukla Yajurveda scholar with 15+ years of lineage experience performing authentic pujas at Mangalnath Mandir, Mahakaleshwar, and Ramghat.",
+        "what_is": "When devotees travel from across India and overseas to Ujjain for life-changing rituals like Kaal Sarp Dosh, Mangal Dosh Bhat Puja, or Pitra Shanti, finding a genuine Pandit Ji in Ujjain is the single most important step. Pandit Rahul Sharma provides complete transparency in Dakshina, arranges 100% pure Vedic samagri (including certified silver Nag-Nagin pairs), and conducts unhurried, scripturally accurate ceremonies with full devotion.",
+        "symptoms": [
+            "Direct Pandit Ji Ujjain Contact: Call or WhatsApp +91-9752041540 anytime",
+            "15+ Years Authentic Experience at Mangalnath, Mahakal & Ramghat",
+            "100% Transparent Dakshina — Zero hidden demands or surprises during puja",
+            "Free Kundali / Horoscope Check before booking any ritual",
+            "Complete Pilgrim Assistance: Temple timings, Bhasma Aarti & nearby hotel guidance",
+            "Live Video Streaming Puja & Courier Prasad available for remote / NRI devotees"
+        ],
+        "vidhi_steps": [
+            ("Step 1: Free Kundali & Dosh Consultation", "Call or WhatsApp your birth date, time, and place to +91-9752041540. Pandit Ji checks whether you truly need Kaal Sarp, Mangal, or Pitra Puja."),
+            ("Step 2: Auspicious Muhurat Selection", "Pandit Ji selects the best Shubh Muhurat aligned with your Janma Rashi and travel schedule."),
+            ("Step 3: Advance Samagri Preparation", "All Vedic materials, pure silver Nag-Nagin, Panchamrit, and fresh flowers are prepared before you reach Ujjain."),
+            ("Step 4: Authentic Vedic Sankalp & Ritual", "Sit peacefully with your family for 2 to 3 hours of pure Vedic chanting, Abhishek, Havan, and Shipra Visarjan."),
+            ("Step 5: Mahakal Darshan & Post-Puja Guidance", "Receive blessed Raksha Sutra, simple daily remedies, and darshan guidance for Mahakaleshwar Jyotirlinga.")
+        ],
+        "samagri_list": [
+            "All puja samagri, copper/silver items, Panchamrit, and Havan herbs arranged by Pandit Ji",
+            "Devotees only need to bring clean traditional attire (Dhoti-Kurta / Saree or Kurta-Pajama)"
+        ],
+        "faqs": [
+            ("Who is the best Pandit Ji in Ujjain for Kaal Sarp and Mangal Dosh Puja?", "Pandit Rahul Sharma (+91-9752041540) is widely trusted by 10,000+ devotees across India and abroad for authentic Shukla Yajurveda procedures, calm guidance, and zero hidden charges at Mangalnath Temple and Ramghat."),
+            ("What is the contact number of Pandit Ji in Ujjain?", "You can call or WhatsApp Pandit Rahul Sharma directly on +91-9752041540 or email rahulsharma78039@gmail.com."),
+            ("Where is Pandit Ji located in Ujjain?", "Near Mangalnath Mandir Road, Ujjain, Madhya Pradesh (456006), close to both Mangalnath Temple and Ramghat."),
+            ("How much does Pandit Ji charge for Puja in Ujjain?", "Charges vary transparently between ₹2,100 to ₹5,100 depending on group vs. individual puja, samagri, and silver items. Advance token is ₹501."),
+            ("Does Pandit Ji help with stay and travel guidance in Ujjain?", "Yes, upon booking, Pandit Ji guides devotees on clean family hotels, dharamshalas, and local transport near the temples.")
+        ]
+    },
+    {
+        "slug": "ujjain-pandit-ji-contact-number",
+        "title": "Ujjain Pandit Ji Contact Number (+91-9752041540) | Puja Booking",
+        "description": "Get official Ujjain Pandit Ji contact number +91-9752041540 (Pandit Rahul Sharma) for Kaal Sarp Puja, Bhat Puja at Mangalnath, Rudrabhishek & Kundali check.",
+        "keywords": "ujjain pandit ji contact number, pandit ji ujjain phone number, pandit ji ujjain whatsapp, mangalnath pandit contact number, kaal sarp puja ujjain pandit contact",
+        "category": "pandit-ujjain",
+        "breadcrumbs": [("Pandit Ji Ujjain", "pandit-ji-ujjain.html"), ("Contact Number", "")],
+        "h1": "Ujjain Pandit Ji Contact Number & Booking",
+        "hindi_title": "उज्जैन पंडित जी संपर्क नंबर (+91-9752041540) — सीधी बात एवं व्हाट्सएप बुकिंग",
+        "mantra": "ॐ श्री गणेशाय नमः । ॐ नमः शिवाय ॥",
+        "mantra_name": "शुभ आरंभ मंत्र",
+        "mantra_meaning": "Invoking Lord Ganesha and Lord Shiva before commencing any auspicious journey or spiritual inquiry.",
+        "image": "images/pandit-hero.jpg",
+        "hero_desc": "Connect directly with Pandit Rahul Sharma in Ujjain with no middlemen or agents. Call or WhatsApp +91-9752041540 for immediate Muhurat checking, transparent pricing, and temple slot booking.",
+        "what_is": "Many pilgrims arriving at Ujjain Junction or Mahakal Lok face confusion due to unauthorized touts. Calling Pandit Ji directly at +91-9752041540 connects you straight to a verified Mangalnath & Ramghat Vedic priest who coordinates everything personally before you leave your city.",
+        "symptoms": [
+            "Direct Phone Call: +91-9752041540 (6:00 AM to 10:00 PM Daily)",
+            "24x7 WhatsApp Support: +91-9752041540 (Send Kundali for free review)",
+            "Official Email: rahulsharma78039@gmail.com",
+            "Location: Mangalnath Mandir Road, Ujjain, MP 456006",
+            "No Agents or Middlemen — Speak directly to Pandit Rahul Sharma"
+        ],
+        "vidhi_steps": [
+            ("Send Your Details on WhatsApp", "Share Name, Phone, Preferred Date, and Birth Details (or Puja Name) on +91-9752041540."),
+            ("Receive Complete Cost & Muhurat", "Pandit Ji confirms the exact Shubh Muhurat, required samagri, and fixed dakshina upfront."),
+            ("Confirm Slot with ₹501 Token", "Confirm your booking via UPI QR and receive temple location pin & arrival instructions.")
+        ],
+        "samagri_list": [
+            "Direct WhatsApp location pin for Mangalnath Temple & Ramghat",
+            "Free travel guidance from Ujjain Junction / Indore Airport"
+        ],
+        "faqs": [
+            ("Is +91-9752041540 available on WhatsApp?", "Yes, both voice calls and WhatsApp messages/video calls are active on +91-9752041540."),
+            ("How early should I call Pandit Ji before coming to Ujjain?", "Calling 2 to 5 days in advance (or 7 days before Amavasya/Tuesdays) ensures smooth scheduling and fresh samagri arrangement.")
+        ]
+    },
+    {
+        "slug": "best-pandit-for-kaal-sarp-puja-ujjain",
+        "title": "Best Pandit for Kaal Sarp Puja in Ujjain | Pandit Rahul Sharma",
+        "description": "Book the best Pandit Ji for Kaal Sarp Dosh Puja in Ujjain. Pandit Rahul Sharma (15+ yrs exp) performs authentic Vedic Nivaran at Mangalnath & Ramghat. Call +91-9752041540.",
+        "keywords": "best pandit for kaal sarp puja in ujjain, pandit ji ujjain kaal sarp puja, famous pandit in ujjain, kaal sarp dosh pandit ujjain",
+        "category": "pandit-ujjain",
+        "breadcrumbs": [("Pandit Ji Ujjain", "pandit-ji-ujjain.html"), ("Best Kaal Sarp Pandit", "")],
+        "h1": "Best Pandit for Kaal Sarp Puja in Ujjain",
+        "hindi_title": "उज्जैन में काल सर्प पूजा के लिए सर्वश्रेष्ठ पंडित जी — पंडित राहुल शर्मा",
+        "mantra": "ॐ नवकुलाय विद्यमहे विषदन्ताय धीमहि तन्नो सर्पः प्रचोदयात् ॥",
+        "mantra_name": "काल सर्प शांति महामंत्र",
+        "mantra_meaning": "May the nine divine serpent energies be pacified and bestow peace, stability, and protection upon the devotee.",
+        "image": "images/kaal-sharp-dosh.jpg",
+        "hero_desc": "Discover why thousands of devotees choose Pandit Rahul Sharma for authentic, unhurried Kaal Sarp Dosh Nivaran Puja in Ujjain—combining Vedic mantra accuracy with honest guidance.",
+        "what_is": "Kaal Sarp Dosh Shanti requires precise Sanskrit pronunciation of Rahu-Ketu Beej Mantras, proper Rudrabhishek, and authentic Silver Nag-Nagin Visarjan. A rushed 20-minute ritual does not yield results. Pandit Rahul Sharma dedicates 2.5 to 3 full hours to every individual sankalp so devotees experience genuine mental peace and positive life shifts.",
+        "symptoms": [
+            "Dedicated 2.5 to 3 Hours Complete Shukla Yajurveda Vidhi (Never rushed)",
+            "Includes Certified Pure Silver Nag-Nagin Pair + Full Samagri",
+            "Covers All 12 Types: Anant, Kulik, Vasuki, Shankhpal, Takshak, Sheshnag & more",
+            "Performed at Sacred Shipra Ramghat & Mangalnath Kshetra",
+            "100% Honest Pricing & Free Pre-Puja Horoscope Verification"
+        ],
+        "vidhi_steps": [
+            ("Kundali Diagnosis", "Confirming which of the 12 Kaal Sarp types is active in your birth chart."),
+            ("Gauri-Ganesh & Navgrah Sankalp", "Initiating the ritual with your Gotra and family names."),
+            ("Rahu-Ketu Mantra Jaap & Rudrabhishek", "Cooling planetary serpent dosha through Panchamrit Shiva Abhishek."),
+            ("Nag-Nagin Visarjan at Shipra", "Completing the ritual cleanly at holy Ramghat.")
+        ],
+        "samagri_list": [
+            "Pure Silver Nag-Nagin Pair, Panchamrit, Belpatra, Navadhanya, and Havan herbs"
+        ],
+        "faqs": [
+            ("How do I identify an authentic Pandit Ji in Ujjain?", "Look for transparent upfront dakshina, proper 2.5+ hour vidhi explanation, verified certificates, and direct communication without middlemen."),
+            ("Can I book an individual puja with Pandit Rahul Sharma?", "Yes, individual (Niji) Kaal Sarp Puja is available every day with dedicated Vedic priests.")
+        ]
+    },
     # --- SACRED TEMPLES & GHATS (6 PAGES) ---
     {
         "slug": "mangalnath-mandir-ujjain",

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vedicpujaujja.in/sitemap.xml
+Sitemap: https://pandit-ji-ujjain.onrender.com/sitemap.xml

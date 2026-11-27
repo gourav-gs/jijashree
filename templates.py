@@ -1,7 +1,25 @@
 # templates.py
 import json
+import html
 
-def get_header(current_slug, title, category="home", breadcrumbs=None):
+BASE_URL = "https://pandit-ji-ujjain.onrender.com"
+
+DEFAULT_KEYWORDS = (
+    "pandit ji ujjain, best pandit ji in ujjain, ujjain pandit ji, pandit ji ujjain contact number, "
+    "kaal sarp puja ujjain, kaal sarp dosh puja ujjain, mangal dosh puja ujjain, bhat puja mangalnath, "
+    "mahamrityunjay jaap ujjain, rudrabhishek ujjain, pandit rahul sharma ujjain"
+)
+
+def get_header(
+    current_slug,
+    title,
+    category="home",
+    breadcrumbs=None,
+    description="",
+    keywords="",
+    og_image="images/pandit-hero.jpg",
+    base_url=BASE_URL,
+):
     bread_html = ""
     if breadcrumbs:
         bread_items = ['<li><a href="index.html">Home</a></li>']
@@ -20,13 +38,41 @@ def get_header(current_slug, title, category="home", breadcrumbs=None):
   </div>
 """
 
+    page_url = f"{base_url}/" if current_slug == "index" else f"{base_url}/{current_slug}.html"
+    img_abs = f"{base_url}/{og_image.lstrip('/')}"
+    esc_title = html.escape(title, quote=True)
+    esc_desc = html.escape(
+        description or "Pandit Ji Ujjain — Book authentic Kaal Sarp Dosh Puja, Mangal Dosh Bhat Puja at Mangalnath & Rudrabhishek with Pandit Rahul Sharma (+91-9752041540).",
+        quote=True,
+    )
+    esc_kw = html.escape(keywords or DEFAULT_KEYWORDS, quote=True)
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title}</title>
-  
+  <title>{esc_title}</title>
+  <meta name="description" content="{esc_desc}">
+  <meta name="keywords" content="{esc_kw}">
+  <meta name="author" content="Pandit Rahul Sharma — Pandit Ji Ujjain">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+
+  <!-- Open Graph / WhatsApp / Social Preview -->
+  <meta property="og:site_name" content="Pandit Ji Ujjain — Pandit Rahul Sharma">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="{page_url}">
+  <meta property="og:title" content="{esc_title}">
+  <meta property="og:description" content="{esc_desc}">
+  <meta property="og:image" content="{img_abs}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc_title}">
+  <meta name="twitter:description" content="{esc_desc}">
+  <meta name="twitter:image" content="{img_abs}">
+
   <!-- Favicon / Google Search & Browser Icons -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
@@ -62,7 +108,7 @@ def get_header(current_slug, title, category="home", breadcrumbs=None):
   <header class="top-bar">
     <div class="container">
       <div class="top-bar-location">
-        <span>📍 Mangalnath Mandir &amp; Ramghat, Ujjain (M.P.)</span>
+        <span>📍 Pandit Ji Ujjain • Mangalnath Mandir &amp; Ramghat (M.P.)</span>
       </div>
       <div class="top-bar-contact">
         <a href="tel:+919752041540">📞 +91-9752041540</a>
@@ -76,20 +122,20 @@ def get_header(current_slug, title, category="home", breadcrumbs=None):
   <nav class="navbar" id="navbar">
     <div class="container">
       <a href="index.html" class="navbar-brand">
-        <img src="images/logo/Logo.png" alt="Pandit Rahul Sharma Logo" class="navbar-logo" width="52" height="52">
+        <img src="images/logo/Logo.png" alt="Pandit Ji Ujjain - Pandit Rahul Sharma Logo" class="navbar-logo" width="52" height="52">
         <div class="brand-text-wrap">
           <span class="brand-title">पंडित राहुल शर्मा</span>
-          <span class="brand-subtitle">Vedic Puja Ujjain</span>
+          <span class="brand-subtitle">Pandit Ji Ujjain • Vedic Puja</span>
         </div>
       </a>
 
       <div class="nav-menu">
         <a href="index.html" class="nav-link {'active' if current_slug == 'index' else ''}">Home</a>
-        <a href="kaal-sarp-dosh-puja-ujjain.html" class="nav-link {'active' if 'kaal-sarp' in current_slug else ''}">Kaal Sarp Puja</a>
+        <a href="pandit-ji-ujjain.html" class="nav-link {'active' if 'pandit' in current_slug else ''}">Pandit Ji</a>
+        <a href="kaal-sarp-dosh-puja-ujjain.html" class="nav-link {'active' if 'kaal-sarp' in current_slug else ''}">Kaal Sarp</a>
         <a href="mangal-dosh-puja-ujjain.html" class="nav-link {'active' if 'mangal' in current_slug or 'bhat' in current_slug else ''}">Mangal Dosh</a>
         <a href="mahamrityunjay-jaap-ujjain.html" class="nav-link {'active' if 'mahamrityunjay' in current_slug or 'rudra' in current_slug else ''}">Mahamrityunjay</a>
         <a href="online-puja-booking-ujjain.html" class="nav-link {'active' if 'online' in current_slug else ''}">Online Puja</a>
-        <a href="reviews.html" class="nav-link {'active' if current_slug == 'reviews' else ''}">Reviews</a>
         <a href="contact.html" class="nav-link {'active' if current_slug == 'contact' else ''}">Contact</a>
       </div>
 
@@ -112,16 +158,18 @@ def get_header(current_slug, title, category="home", breadcrumbs=None):
   <aside class="mobile-drawer" id="mobileDrawer">
     <div class="mobile-drawer-header">
       <div class="navbar-brand">
-        <img src="images/logo/Logo.png" alt="Pandit Rahul Sharma" class="navbar-logo" width="44" height="44">
+        <img src="images/logo/Logo.png" alt="Pandit Ji Ujjain - Pandit Rahul Sharma" class="navbar-logo" width="44" height="44">
         <div class="brand-text-wrap">
           <span class="brand-title">पंडित राहुल शर्मा</span>
-          <span class="brand-subtitle">उज्जैन तीर्थ पुरोहित</span>
+          <span class="brand-subtitle">पंडित जी उज्जैन • तीर्थ पुरोहित</span>
         </div>
       </div>
       <button class="mobile-drawer-close" id="drawerCloseBtn" aria-label="Close Menu">✕</button>
     </div>
     <div class="mobile-nav-links">
       <a href="index.html">🏠 Home <span>›</span></a>
+      <a href="pandit-ji-ujjain.html">🙏 Pandit Ji Ujjain (Guide) <span>›</span></a>
+      <a href="ujjain-pandit-ji-contact-number.html">📞 Ujjain Pandit Contact Number <span>›</span></a>
       <a href="kaal-sarp-dosh-puja-ujjain.html">🐍 Kaal Sarp Dosh Puja <span>›</span></a>
       <a href="mangal-dosh-puja-ujjain.html">🔴 Mangal Dosh / Bhat Puja <span>›</span></a>
       <a href="mahamrityunjay-jaap-ujjain.html">🔱 Mahamrityunjay Jaap <span>›</span></a>
@@ -132,11 +180,11 @@ def get_header(current_slug, title, category="home", breadcrumbs=None):
       <a href="kaal-sarp-puja-dates-muhurat.html">📅 Shubh Muhurat 2026 <span>›</span></a>
       <a href="kaal-sarp-puja-cost-ujjain.html">💰 Puja Cost &amp; Samagri <span>›</span></a>
       <a href="online-puja-booking-ujjain.html">📹 Online Puja Booking <span>›</span></a>
-      <a href="about-pandit-ji.html">🙏 About Pandit Ji <span>›</span></a>
+      <a href="about-pandit-ji.html">📖 About Pandit Rahul Sharma <span>›</span></a>
       <a href="gallery.html">🖼️ Puja Gallery <span>›</span></a>
       <a href="certificates.html">📜 Certificates <span>›</span></a>
       <a href="reviews.html">⭐ Devotee Reviews <span>›</span></a>
-      <a href="contact.html">📞 Contact &amp; How to Reach <span>›</span></a>
+      <a href="contact.html">📍 Contact &amp; How to Reach <span>›</span></a>
     </div>
     <div style="margin-top: auto; padding-top: 20px;">
       <a href="tel:+919752041540" class="btn-primary" style="width: 100%; justify-content: center;">
@@ -155,12 +203,12 @@ def get_footer(current_slug):
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4>पंडित राहुल शर्मा — उज्जैन</h4>
+          <h4>पंडित जी उज्जैन — पंडित राहुल शर्मा</h4>
           <p style="color: #D2BFB1; font-size: 0.95rem; line-height: 1.7; margin-bottom: 16px;">
-            Authentic Vedic scholar with 15+ years of ritual expertise at Mangalnath Mandir, Mahakaleshwar &amp; Ramghat, Ujjain. Thousands of devotees guided in overcoming planetary obstacles with genuine Vedic procedures.
+            Trusted <strong>Pandit Ji Ujjain</strong> with 15+ years of authentic Vedic ritual expertise at Mangalnath Mandir, Mahakaleshwar &amp; Ramghat, Ujjain. Dedicated guidance for Kaal Sarp Dosh, Mangal Dosh Bhat Puja, and Mahamrityunjay Jaap.
           </p>
           <div style="display: flex; gap: 10px; flex-direction: column; font-size: 0.9rem; color: #FAF0D7;">
-            <div>📍 Ujjain, Madhya Pradesh (Near Mangalnath Mandir)</div>
+            <div>📍 Mangalnath Mandir Road, Ujjain, M.P. 456006</div>
             <div>📞 Direct Call: <a href="tel:+919752041540" style="color:#FFF; font-weight:700;">+91-9752041540</a></div>
             <div>💬 WhatsApp: <a href="https://wa.me/919752041540" style="color:#25D366; font-weight:700;">+91-9752041540</a></div>
             <div>✉️ Email: rahulsharma78039@gmail.com</div>
@@ -171,6 +219,7 @@ def get_footer(current_slug):
           <h4>Kaal Sarp Ecosystem</h4>
           <div class="footer-links">
             <a href="kaal-sarp-dosh-puja-ujjain.html">Kaal Sarp Dosh Puja Ujjain</a>
+            <a href="best-pandit-for-kaal-sarp-puja-ujjain.html">Best Kaal Sarp Pandit Ujjain</a>
             <a href="anant-kaal-sarp-dosh.html">Anant Kaal Sarp Dosh</a>
             <a href="kulik-kaal-sarp-dosh.html">Kulik Kaal Sarp Dosh</a>
             <a href="vasuki-kaal-sarp-dosh.html">Vasuki Kaal Sarp Dosh</a>
@@ -198,8 +247,10 @@ def get_footer(current_slug):
         </div>
 
         <div class="footer-col">
-          <h4>Sacred Temples &amp; Info</h4>
+          <h4>Pandit Ji Ujjain &amp; Temples</h4>
           <div class="footer-links">
+            <a href="pandit-ji-ujjain.html">Pandit Ji Ujjain (Main Guide)</a>
+            <a href="ujjain-pandit-ji-contact-number.html">Pandit Ji Contact Number</a>
             <a href="mangalnath-mandir-ujjain.html">Mangalnath Mandir Guide</a>
             <a href="mahakaleshwar-temple-ujjain.html">Mahakaleshwar Jyotirlinga</a>
             <a href="ramghat-ujjain-puja.html">Ramghat Shipra River</a>
@@ -215,8 +266,8 @@ def get_footer(current_slug):
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Pandit Rahul Sharma (पंडित राहुल शर्मा) — Vedic Puja Services Ujjain. All Rights Reserved.</p>
-        <p style="margin-top: 6px;">Authentic Vedic ceremonies performed with Vedic samagri at Mangalnath, Mahakal &amp; Ramghat.</p>
+        <p>© 2026 Pandit Ji Ujjain — Pandit Rahul Sharma (पंडित राहुल शर्मा). All Rights Reserved.</p>
+        <p style="margin-top: 6px;">Authentic Vedic ceremonies performed with Vedic samagri at Mangalnath, Mahakaleshwar &amp; Ramghat, Ujjain.</p>
       </div>
     </div>
   </footer>
@@ -226,7 +277,7 @@ def get_footer(current_slug):
     <a href="tel:+919752041540" class="bar-call">
       <span>📞 Call Pandit Ji</span>
     </a>
-    <a href="https://wa.me/919752041540?text=Hello%20Pandit%20Rahul%20Sharma%20Ji,%20I%20want%20to%20book%20a%20puja%20service%20in%20Ujjain.%20Please%20guide%20me." class="bar-whatsapp" target="_blank" rel="noopener">
+    <a href="https://wa.me/919752041540?text=Hello%20Pandit%20Ji%20Ujjain%20(Rahul%20Sharma%20Ji),%20I%20want%20to%20book%20a%20puja%20service%20in%20Ujjain.%20Please%20guide%20me." class="bar-whatsapp" target="_blank" rel="noopener">
       <span>💬 WhatsApp Now</span>
     </a>
   </aside>
@@ -236,25 +287,45 @@ def get_footer(current_slug):
 </html>
 """
 
-def generate_schema(page_data):
-    """Generate Schema.org JSON-LD for LocalBusiness/ReligiousService, BreadcrumbList, and FAQPage."""
+def generate_schema(page_data, base_url=BASE_URL):
+    """Generate Schema.org JSON-LD for WebSite, ReligiousService, BreadcrumbList, and FAQPage."""
     slug = page_data.get('slug', 'index')
-    url = f"https://vedicpujaujja.in/{slug}.html" if slug != 'index' else "https://vedicpujaujja.in/"
-    title = page_data.get('title', 'Pandit Rahul Sharma - Vedic Puja Ujjain')
+    url = f"{base_url}/{slug}.html" if slug != 'index' else f"{base_url}/"
+    title = page_data.get('title', 'Pandit Ji Ujjain — Pandit Rahul Sharma')
     description = page_data.get('description', '')
 
     schemas = []
 
-    # 1. LocalBusiness / ReligiousService Schema
+    if slug == 'index':
+        schemas.append({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "Pandit Ji Ujjain",
+            "alternateName": ["Pandit Rahul Sharma Ujjain", "Ujjain Pandit Ji", "Vedic Puja Ujjain"],
+            "url": f"{base_url}/"
+        })
+
+    # LocalBusiness / ReligiousService Schema
     religious_service = {
         "@context": "https://schema.org",
         "@type": "ReligiousService",
-        "name": f"{title} - Pandit Rahul Sharma",
+        "name": "Pandit Ji Ujjain — Pandit Rahul Sharma" if slug == "index" else f"{title}",
+        "alternateName": ["Pandit Ji Ujjain", "Ujjain Pandit Ji", "Pandit Rahul Sharma Ujjain", "Vedic Puja Ujjain"],
         "url": url,
         "description": description,
-        "image": "https://vedicpujaujja.in/favicon-512x512.png",
+        "image": f"{base_url}/favicon-512x512.png",
         "telephone": "+91-9752041540",
         "priceRange": "₹₹",
+        "areaServed": ["Ujjain", "Indore", "Madhya Pradesh", "India", "Worldwide"],
+        "knowsAbout": [
+            "Kaal Sarp Dosh Puja Ujjain",
+            "Mangal Dosh Puja Ujjain",
+            "Bhat Puja Mangalnath Mandir",
+            "Mahamrityunjay Jaap Ujjain",
+            "Rudrabhishek Puja",
+            "Narayan Nagbali Puja",
+            "Pitra Dosh Nivaran"
+        ],
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "Mangalnath Mandir Road",
@@ -279,21 +350,22 @@ def generate_schema(page_data):
         "provider": {
             "@type": "Person",
             "name": "Pandit Rahul Sharma",
-            "jobTitle": "Vedic Scholar & Priest",
+            "alternateName": "Pandit Ji Ujjain",
+            "jobTitle": "Vedic Scholar & Priest in Ujjain",
             "telephone": "+91-9752041540",
             "email": "rahulsharma78039@gmail.com"
         }
     }
     schemas.append(religious_service)
 
-    # 2. BreadcrumbList Schema
+    # BreadcrumbList Schema
     breadcrumbs = page_data.get('breadcrumbs', [])
     if breadcrumbs:
         items = [{
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://vedicpujaujja.in/"
+            "item": f"{base_url}/"
         }]
         for idx, (b_name, b_url) in enumerate(breadcrumbs, start=2):
             item_data = {
@@ -302,7 +374,7 @@ def generate_schema(page_data):
                 "name": b_name
             }
             if b_url:
-                item_data["item"] = f"https://vedicpujaujja.in/{b_url}"
+                item_data["item"] = f"{base_url}/{b_url}"
             items.append(item_data)
         schemas.append({
             "@context": "https://schema.org",
@@ -310,7 +382,7 @@ def generate_schema(page_data):
             "itemListElement": items
         })
 
-    # 3. FAQPage Schema
+    # FAQPage Schema
     faqs = page_data.get('faqs', [])
     if faqs:
         main_entity = []
